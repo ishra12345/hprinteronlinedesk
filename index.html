@@ -1,0 +1,1317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H Printers Online Desk | Printer Learning Guides</title>
+<meta name="description" content="Learn how to use printers with easy educational guides. Explore paper loading, ink filling, print settings, printing tips and step-by-step printer tutorials.">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #283548;
+    background: #f7f9fc;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #174ea6;
+}
+
+.logo span {
+    color: #ff7b28;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    font-size: 15px;
+    font-weight: 600;
+    color: #263449;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff7b28;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.hero {
+    background:
+    linear-gradient(110deg, rgba(9,35,78,0.94), rgba(24,88,160,0.85)),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyef8mcI36c4JhPyv8IIOvfGM55yhMqMhQMBRR3OY78g&s=10');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e5efff;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff7b28;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e86716;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    color: #163e78;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #66758a;
+    max-width: 750px;
+    margin: auto;
+}
+
+.intro {
+    background: white;
+}
+
+.intro-content {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.intro-content h2 {
+    font-size: 32px;
+    color: #163e78;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    margin-bottom: 16px;
+    color: #5c6878;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.09);
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 21px;
+    color: #174a8b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #647184;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    color: #ff7b28;
+    font-weight: bold;
+}
+
+.blue-section {
+    background: #edf4ff;
+}
+
+.guide-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.guide-content img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.guide-text h3 {
+    font-size: 28px;
+    color: #174a8b;
+    margin-bottom: 15px;
+}
+
+.guide-text p {
+    color: #5c6878;
+    margin-bottom: 15px;
+}
+
+.guide-text ul {
+    padding-left: 20px;
+}
+
+.guide-text li {
+    margin-bottom: 10px;
+}
+
+.steps {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.steps h3 {
+    color: #174a8b;
+    margin-bottom: 15px;
+}
+
+.steps li {
+    margin-bottom: 10px;
+}
+
+.tips-box {
+    background: #ffffff;
+    border-left: 5px solid #ff7b28;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.tips-box h3 {
+    color: #174a8b;
+    margin-bottom: 12px;
+}
+
+.tips-box p {
+    color: #5c6878;
+}
+
+.faq-item {
+    background: white;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.faq-item h3 {
+    color: #174a8b;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    color: #647184;
+}
+
+.contact-section {
+    background: #163e78;
+    color: white;
+}
+
+.contact-section .section-title h2 {
+    color: white;
+}
+
+.contact-section .section-title p {
+    color: #d9e7ff;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-box {
+    background: white;
+    color: #283548;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-box h3 {
+    color: #174a8b;
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    margin-bottom: 15px;
+    word-wrap: break-word;
+}
+
+.contact-box a {
+    color: #174a8b;
+}
+
+footer {
+    background: #101d31;
+    color: #d9e2ef;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+footer h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+footer p {
+    color: #c0ccdc;
+    margin-bottom: 12px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer ul li {
+    margin-bottom: 12px;
+}
+
+footer ul li a:hover {
+    color: #ff7b28;
+}
+
+.footer-bottom {
+    border-top: 1px solid #2c3c52;
+    text-align: center;
+    padding-top: 20px;
+    color: #b9c5d4;
+    font-size: 14px;
+}
+
+@media(max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .guide-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media(max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+        display: none;
+        margin-top: 15px;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    nav ul li {
+        padding: 12px 0;
+        border-top: 1px solid #eee;
+    }
+
+    .header-inner {
+        justify-content: space-between;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            H Printers <span>Online Desk</span>
+        </a>
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Learn Printing the Easy Way with H Printers Online Desk</h1>
+        <p>
+            Discover simple, educational and step-by-step printer guides.
+            Learn how to load paper, refill ink, print documents, adjust
+            settings and understand everyday printing tasks with confidence.
+        </p>
+        <a href="#printer-guides" class="btn">Explore Printer Guides</a>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section intro">
+    <div class="container intro-content">
+        <h2>Your Everyday Learning Destination for Printer Use</h2>
+
+        <p>
+            Welcome to H Printers Online Desk, an informational website
+            created to make everyday printer usage easier to understand.
+            Printing documents, photographs, assignments and important
+            pages is a common part of daily life, yet many people are
+            unfamiliar with the different printer settings and processes.
+        </p>
+
+        <p>
+            Our website shares educational articles covering basic
+            printing activities in clear and easy-to-follow language.
+            Whether you are learning how to place paper in a printer tray,
+            understanding ink levels, choosing the right paper size or
+            preparing a document for printing, our guides are designed
+            to help you understand each process.
+        </p>
+
+        <p>
+            We believe that learning about printers should not be
+            complicated. That is why we focus on straightforward
+            explanations, useful tips, common printing questions and
+            practical information that readers can explore at their
+            own pace.
+        </p>
+
+        <p>
+            From beginners who are printing their first document to
+            everyday users who want to learn more about printing
+            settings, H Printers Online Desk aims to provide
+            educational information for different printing needs.
+        </p>
+    </div>
+</section>
+
+<!-- MAIN GUIDES -->
+<section class="section" id="printer-guides">
+    <div class="container">
+        <div class="section-title">
+            <h2>Explore Our Printer Learning Guides</h2>
+            <p>
+                Explore helpful topics that explain everyday printer
+                processes, settings, supplies and document preparation.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">📄</div>
+                <h3>How to Load Paper in a Printer</h3>
+                <p>
+                    Learn how to arrange sheets correctly, adjust paper
+                    guides, understand tray markings and prepare paper
+                    before starting a print job.
+                </p>
+                <a href="#paper-guide" class="read-more">Read Guide →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🖋️</div>
+                <h3>How to Fill Printer Ink</h3>
+                <p>
+                    Understand ink tank filling basics, ink bottle
+                    identification, ink level checking and the
+                    importance of following model instructions.
+                </p>
+                <a href="#ink-guide" class="read-more">Read Guide →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>Understanding Print Settings</h3>
+                <p>
+                    Learn about paper size, print quality, orientation,
+                    colour selection, page ranges and other commonly
+                    used print options.
+                </p>
+                <a href="#settings-guide" class="read-more">Read Guide →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🖨️</div>
+                <h3>How to Print a Document</h3>
+                <p>
+                    Discover how to open a document, choose a printer,
+                    review print options and begin printing from
+                    your computer.
+                </p>
+                <a href="#printing-guide" class="read-more">Read Guide →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📑</div>
+                <h3>Paper Sizes Explained</h3>
+                <p>
+                    Understand common paper sizes such as A4, A5,
+                    Letter and Legal, and learn where these sizes
+                    are generally used.
+                </p>
+                <a href="#paper-sizes" class="read-more">Read Guide →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🧹</div>
+                <h3>Understanding Print Quality</h3>
+                <p>
+                    Learn about print quality options, ink usage,
+                    paper selection and simple printing habits
+                    that can help produce clear pages.
+                </p>
+                <a href="#quality-guide" class="read-more">Read Guide →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PAPER GUIDE -->
+<section class="section blue-section" id="paper-guide">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>How to Put Paper in a Printer</h2>
+            <p>
+                Learn the basic process of placing paper in a printer
+                and preparing it for everyday printing.
+            </p>
+        </div>
+
+        <div class="guide-content">
+            <div class="guide-text">
+                <h3>Preparing Paper Before Printing</h3>
+
+                <p>
+                    Paper placement is one of the basic tasks involved
+                    in using a printer. Correctly arranged paper can
+                    help reduce common printing interruptions and
+                    make the printing process easier to understand.
+                </p>
+
+                <p>
+                    Different printer models may use rear paper feeders,
+                    front trays, cassette trays or other paper-loading
+                    arrangements. Always refer to the instructions
+                    provided for your particular model.
+                </p>
+
+                <ul>
+                    <li>Use paper suitable for your printer.</li>
+                    <li>Check that the sheets are clean and dry.</li>
+                    <li>Align the paper edges before placing them.</li>
+                    <li>Adjust the paper guides without bending the sheets.</li>
+                    <li>Check the recommended paper quantity.</li>
+                </ul>
+            </div>
+
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJi2PaeCNz5-UYUw8W-7DPBDl6s1t2voZhmLh4suhP3QrMgTPBbdBqONM&s=10"
+                alt="Paper and printing materials arranged on a desk">
+            </div>
+        </div>
+
+        <div class="steps">
+            <h3>Basic Steps for Paper Loading</h3>
+            <ol>
+                <li>Identify the paper tray or paper feeding area.</li>
+                <li>Prepare a neat stack of compatible paper.</li>
+                <li>Place the paper according to the tray markings.</li>
+                <li>Adjust the paper guides to the paper width.</li>
+                <li>Make sure the paper is not tightly compressed.</li>
+                <li>Check the paper size settings before printing.</li>
+            </ol>
+        </div>
+
+        <div class="tips-box">
+            <h3>Paper Loading Tips</h3>
+            <p>
+                Avoid mixing different paper types or sizes in the
+                same tray unless your printer instructions allow it.
+                Keep paper stored in a dry place and avoid using
+                sheets that are folded, damaged or excessively curled.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- INK GUIDE -->
+<section class="section" id="ink-guide">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>How to Fill Printer Ink</h2>
+            <p>
+                Understand ink filling basics and learn how ink
+                supplies are used in different printer models.
+            </p>
+        </div>
+
+        <div class="guide-content">
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9DwCS5jnXLuWxfrnjdAEOZaxKPluT93awBKv37_O9FRgSy3WdpcymYDDP&s=10"
+                alt="Colourful ink supplies">
+            </div>
+
+            <div class="guide-text">
+                <h3>Understanding Printer Ink</h3>
+
+                <p>
+                    Ink is an important printing supply used to
+                    produce text, images, graphics and photographs.
+                    Many ink printers use separate ink colours,
+                    while other models use individual cartridges.
+                </p>
+
+                <p>
+                    Before learning about ink filling, it is
+                    important to understand which ink type,
+                    bottle design and colour arrangement are
+                    intended for your printer model.
+                </p>
+
+                <ul>
+                    <li>Identify the correct ink type and colour.</li>
+                    <li>Read the manufacturer's ink filling instructions.</li>
+                    <li>Check the ink level before filling.</li>
+                    <li>Keep the filling area clean.</li>
+                    <li>Follow the recommended filling quantity.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="steps">
+            <h3>Basic Ink Filling Process</h3>
+            <ol>
+                <li>Identify the ink tank and its corresponding colour.</li>
+                <li>Confirm the ink bottle is compatible with your model.</li>
+                <li>Read the model-specific filling instructions.</li>
+                <li>Carefully fill the appropriate tank as directed.</li>
+                <li>Close the ink tank caps properly.</li>
+                <li>Check the ink level after completing the process.</li>
+            </ol>
+        </div>
+
+        <div class="tips-box">
+            <h3>Important Ink Information</h3>
+            <p>
+                Printer ink types are not interchangeable in every
+                model. Using an incorrect ink type may affect
+                printing results. Read the printer manufacturer's
+                instructions before filling any ink tank.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRINT SETTINGS -->
+<section class="section blue-section" id="settings-guide">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Understanding Printer Settings</h2>
+            <p>
+                Learn how different printing options influence
+                the appearance and layout of your documents.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Paper Size</h3>
+                <p>
+                    Paper size determines the dimensions of the
+                    printed page. Select a size that matches
+                    the paper placed in your printer.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Print Orientation</h3>
+                <p>
+                    Portrait orientation displays a page vertically,
+                    while landscape orientation displays it horizontally.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Colour Printing</h3>
+                <p>
+                    Colour options allow users to print documents
+                    in colour or grayscale, depending on the
+                    document and available settings.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Print Quality</h3>
+                <p>
+                    Quality settings may include draft, standard
+                    and higher-quality modes depending on the
+                    printer and application.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Page Selection</h3>
+                <p>
+                    Page selection allows you to print specific
+                    pages, a page range or an entire document.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Copies</h3>
+                <p>
+                    The copies setting determines how many
+                    duplicate copies of a document you want
+                    to print.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- DOCUMENT PRINTING -->
+<section class="section" id="printing-guide">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>How to Print a Document</h2>
+            <p>
+                Follow the basic steps to prepare a document
+                and print it using commonly available options.
+            </p>
+        </div>
+
+        <div class="guide-content">
+
+            <div class="guide-text">
+                <h3>Printing from a Computer</h3>
+
+                <p>
+                    Printing a document from a computer generally
+                    involves opening the file, selecting the
+                    print option and reviewing the settings.
+                    Most document applications provide a print
+                    menu that displays available printing options.
+                </p>
+
+                <p>
+                    You can use these options to choose page
+                    ranges, paper sizes, orientation and the
+                    number of copies before beginning the job.
+                </p>
+            </div>
+
+            <div>
+                <img src="https://www.prinkweb.com/cdn/shop/articles/ae271e02-afe7-426a-ace2-d2a464f10103.webp?v=1789271056&width=1100"
+                alt="Documents and office stationery">
+            </div>
+
+        </div>
+
+        <div class="steps">
+            <h3>Steps to Print a Document</h3>
+            <ol>
+                <li>Open the document you want to print.</li>
+                <li>Click File and select Print, or use Ctrl + P.</li>
+                <li>Select your preferred printer from the list.</li>
+                <li>Choose the required paper size.</li>
+                <li>Review the orientation and page range.</li>
+                <li>Choose the number of copies.</li>
+                <li>Review the print preview.</li>
+                <li>Click Print to begin.</li>
+            </ol>
+        </div>
+
+    </div>
+</section>
+
+<!-- PAPER SIZES -->
+<section class="section blue-section" id="paper-sizes">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Common Printer Paper Sizes</h2>
+            <p>
+                Learn about popular paper sizes used for
+                everyday documents and printed materials.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>A4 Paper</h3>
+                <p>
+                    A4 is commonly used for office documents,
+                    school assignments, letters and everyday printing.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>A5 Paper</h3>
+                <p>
+                    A5 is smaller than A4 and is often used
+                    for booklets, notes, flyers and smaller documents.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Letter Paper</h3>
+                <p>
+                    Letter size is commonly used in some regions
+                    for business documents and correspondence.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Legal Paper</h3>
+                <p>
+                    Legal size is longer than Letter paper and
+                    may be used for certain documents and forms.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Photo Paper</h3>
+                <p>
+                    Photo paper is designed for printing
+                    photographs and visual images with
+                    different finishes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Custom Paper Size</h3>
+                <p>
+                    Some printers allow custom page dimensions
+                    when the selected paper size is compatible
+                    with the printer.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRINT QUALITY -->
+<section class="section" id="quality-guide">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Learn About Print Quality</h2>
+            <p>
+                Understand common print quality options
+                and how they are used for different documents.
+            </p>
+        </div>
+
+        <div class="guide-content">
+            <div class="guide-text">
+                <h3>Choosing the Right Print Quality</h3>
+
+                <p>
+                    Print quality options help users choose how
+                    documents and images are produced. Different
+                    quality levels may change the amount of ink
+                    used and the time required to complete a print.
+                </p>
+
+                <p>
+                    Draft or economy settings may be useful for
+                    everyday text documents. Standard settings
+                    can be suitable for regular printing, while
+                    higher-quality settings may be preferred
+                    for photographs and detailed graphics.
+                </p>
+
+                <ul>
+                    <li>Choose draft settings for simple documents.</li>
+                    <li>Use standard quality for routine printing.</li>
+                    <li>Explore higher quality for image printing.</li>
+                    <li>Choose paper appropriate for the document.</li>
+                </ul>
+            </div>
+
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9c85KRsgaLl7tRmRnfU9ECE4HDccP4uKH5vkYk1ew0w&s"
+                alt="Writing and document preparation">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EVERYDAY TIPS -->
+<section class="section blue-section">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Helpful Everyday Printing Tips</h2>
+            <p>
+                Small habits can help make printing tasks
+                easier to understand and organise.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Check Print Preview</h3>
+                <p>
+                    Review the document layout before printing
+                    to identify missing text, incorrect page
+                    breaks or unwanted blank pages.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Use Suitable Paper</h3>
+                <p>
+                    Select paper appropriate for the type of
+                    document or photograph you are printing.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Understand Ink Levels</h3>
+                <p>
+                    Learn how to check ink levels and recognise
+                    the ink indicators displayed by your printer.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Organise Your Documents</h3>
+                <p>
+                    Keep your files organised and give documents
+                    clear names so they are easier to locate
+                    before printing.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Review Page Orientation</h3>
+                <p>
+                    Select portrait or landscape according to
+                    the layout and dimensions of your document.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Choose the Right Paper Tray</h3>
+                <p>
+                    Learn which paper tray is intended for the
+                    paper type and size you are using.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+            <p>
+                Find answers to common questions about
+                everyday printer usage and printing settings.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I put paper in my printer?</h3>
+            <p>
+                Locate the paper tray, arrange compatible
+                sheets neatly, place them according to
+                the tray markings and adjust the paper guides.
+                Refer to your printer's instructions for
+                the correct loading arrangement.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I know which ink to use?</h3>
+            <p>
+                Check your printer model and refer to the
+                manufacturer's ink specifications. Ink
+                compatibility varies between printer models.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How can I print only one page?</h3>
+            <p>
+                Open the print menu and enter the specific
+                page number in the page range field.
+                Review the preview before printing.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How can I print in black and white?</h3>
+            <p>
+                Open the print settings and look for
+                grayscale, monochrome or black-and-white
+                printing options, depending on your printer.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>What is the difference between portrait and landscape?</h3>
+            <p>
+                Portrait is a vertical page orientation,
+                while landscape is a horizontal page orientation.
+                The appropriate option depends on your document layout.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Why should I check print preview?</h3>
+            <p>
+                Print preview helps you review the document
+                before printing. You can check page layout,
+                margins, page ranges and orientation.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I print photographs using a printer?</h3>
+            <p>
+                Many printers can print photographs when
+                compatible photo paper and appropriate
+                printing settings are selected.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Where can I learn about different printer models?</h3>
+            <p>
+                You can explore the manufacturer's
+                documentation and educational articles
+                to understand the features, settings
+                and everyday use of different printer models.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section intro" id="about">
+    <div class="container intro-content">
+
+        <h2>About H Printers Online Desk</h2>
+
+        <p>
+            H Printers Online Desk is an independent
+            educational website dedicated to sharing
+            information about printer usage, printing
+            settings, paper handling, ink filling and
+            document printing processes.
+        </p>
+
+        <p>
+            Our aim is to make everyday printing topics
+            easier to understand through informative
+            articles, simple explanations and educational
+            resources. We create content for readers
+            who want to learn the basics of printer use
+            without complicated terminology.
+        </p>
+
+        <p>
+            Our website is intended for general educational
+            purposes. We encourage readers to consult
+            their printer manufacturer's instructions
+            for model-specific information.
+        </p>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>
+                Contact H Printers Online Desk for
+                website-related enquiries.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-box">
+                <h3>Contact Information</h3>
+
+                <p>
+                    <strong>Address:</strong><br>
+                    HOUSE NO-C-8514, GALI NO - 8,
+                    MOHANPURI, MAUJPUR, Garhi Mendu,
+                    North East Delhi, Delhi-110053
+                </p>
+
+                <p>
+                    <strong>Email:</strong><br>
+                    <a href="mailto:innoprints7@gmail.com">
+                        innoprints7@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong><br>
+                    <a href="tel:+917303445528">
+                        +91 73034 45528
+                    </a>
+                </p>
+            </div>
+
+            <div class="contact-box">
+                <h3>About Our Website</h3>
+
+                <p>
+                    H Printers Online Desk publishes
+                    educational content about everyday
+                    printer use and common printing processes.
+                </p>
+
+                <p>
+                    Our articles are intended to help
+                    readers understand paper loading,
+                    ink usage, document printing and
+                    commonly available printer settings.
+                </p>
+
+                <p>
+                    <a href="mailto:innoprints7@gmail.com">
+                        Email Us →
+                    </a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>H Printers Online Desk</h3>
+
+                <p>
+                    An educational destination for learning
+                    about everyday printing, paper placement,
+                    ink usage, document preparation and
+                    printer settings.
+                </p>
+
+                <p>
+                    Learn printing basics through simple,
+                    informative and easy-to-understand guides.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Legal & Information</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
+                    <li><a href="refund-policy.html">Refund Policy</a></li>
+                    <li><a href="terms-conditions.html">Term & Conditions</a></li>
+                    <li><a href="#contact">Get in Touch</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="year"></span> H Printers Online Desk.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
